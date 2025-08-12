@@ -1,0 +1,6 @@
+__pycache__
+*.pyc
+.cache
+venv/
+*.ann
+id_to_name_table.json
